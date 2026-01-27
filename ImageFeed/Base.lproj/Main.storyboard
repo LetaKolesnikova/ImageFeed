@@ -21,7 +21,7 @@
                                 <rect key="frame" x="0.0" y="118" width="393" height="666"/>
                                 <color key="backgroundColor" systemColor="systemBackgroundColor"/>
                                 <prototypes>
-                                    <tableViewCell clipsSubviews="YES" contentMode="scaleToFill" insetsLayoutMarginsFromSafeArea="NO" selectionStyle="blue" hidesAccessoryWhenEditing="NO" indentationLevel="1" indentationWidth="0.0" reuseIdentifier="ImagesListCell" id="A1Y-8S-dOA" customClass="ImagesListCell" customModule="ImageFeed" customModuleProvider="target">
+                                    <tableViewCell clipsSubviews="YES" contentMode="scaleToFill" insetsLayoutMarginsFromSafeArea="NO" selectionStyle="default" hidesAccessoryWhenEditing="NO" indentationLevel="1" indentationWidth="0.0" reuseIdentifier="ImagesListCell" id="A1Y-8S-dOA" customClass="ImagesListCell" customModule="ImageFeed" customModuleProvider="target">
                                         <rect key="frame" x="0.0" y="50" width="393" height="52"/>
                                         <autoresizingMask key="autoresizingMask"/>
                                         <tableViewCellContentView key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" insetsLayoutMarginsFromSafeArea="NO" tableViewCell="A1Y-8S-dOA" id="3QM-hh-8hV">
@@ -31,15 +31,6 @@
                                                 <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="0" translatesAutoresizingMaskIntoConstraints="NO" id="cQD-ya-tkn">
                                                     <rect key="frame" x="36" y="8" width="1600" height="1059"/>
                                                 </imageView>
-                                                <button opaque="NO" contentMode="scaleToFill" misplaced="YES" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="cDJ-VX-J5c">
-                                                    <rect key="frame" x="310" y="19" width="44" height="44"/>
-                                                    <constraints>
-                                                        <constraint firstAttribute="width" constant="44" id="5er-5j-V8R"/>
-                                                        <constraint firstAttribute="height" constant="44" id="Ewg-2d-0NI"/>
-                                                    </constraints>
-                                                    <state key="normal" title="Button"/>
-                                                    <buttonConfiguration key="configuration" style="plain"/>
-                                                </button>
                                                 <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" misplaced="YES" text="Label" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="bLZ-Py-mfb">
                                                     <rect key="frame" x="16" y="357" width="101.66666666666666" height="6"/>
                                                     <fontDescription key="fontDescription" type="system" pointSize="17"/>
@@ -51,10 +42,8 @@
                                                 <constraint firstItem="cQD-ya-tkn" firstAttribute="leading" secondItem="3QM-hh-8hV" secondAttribute="leadingMargin" constant="16" id="8Nr-vZ-oGy"/>
                                                 <constraint firstItem="bLZ-Py-mfb" firstAttribute="trailing" secondItem="cQD-ya-tkn" secondAttribute="trailing" id="NFg-PS-tI3"/>
                                                 <constraint firstItem="bLZ-Py-mfb" firstAttribute="leading" secondItem="cQD-ya-tkn" secondAttribute="leading" id="hCr-Ym-1Dg"/>
+                                                <constraint firstItem="bLZ-Py-mfb" firstAttribute="top" secondItem="cQD-ya-tkn" secondAttribute="top" id="hsS-XS-1kx"/>
                                                 <constraint firstItem="cQD-ya-tkn" firstAttribute="top" secondItem="3QM-hh-8hV" secondAttribute="topMargin" constant="-7" id="kJq-Df-aYv"/>
-                                                <constraint firstItem="cQD-ya-tkn" firstAttribute="bottom" secondItem="bLZ-Py-mfb" secondAttribute="bottom" id="wGq-Mk-qCf"/>
-                                                <constraint firstItem="cDJ-VX-J5c" firstAttribute="top" secondItem="cQD-ya-tkn" secondAttribute="top" id="xmW-e1-lnX"/>
-                                                <constraint firstItem="cDJ-VX-J5c" firstAttribute="trailing" secondItem="cQD-ya-tkn" secondAttribute="trailing" id="zsa-ed-JzM"/>
                                             </constraints>
                                         </tableViewCellContentView>
                                         <accessibility key="accessibilityConfiguration" identifier="ImagesListCell">
@@ -63,7 +52,6 @@
                                         <connections>
                                             <outlet property="cellImage" destination="cQD-ya-tkn" id="KAc-hX-VYk"/>
                                             <outlet property="dateLabel" destination="bLZ-Py-mfb" id="ItP-Ae-LLd"/>
-                                            <outlet property="likeButton" destination="cDJ-VX-J5c" id="L9a-O5-Ocw"/>
                                         </connections>
                                     </tableViewCell>
                                 </prototypes>
